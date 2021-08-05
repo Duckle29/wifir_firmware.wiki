@@ -22,4 +22,4 @@ The feeds are:
 | Feed name | Description |
 |-----------|-------------|
 | set-state | Set heat-pump state |
-|   config  | Device configuration |
+|   [config](Configuration feed)  | Device configuration |
